@@ -1,0 +1,3 @@
+google-adk
+duckduckgo-search
+python-dotenv
