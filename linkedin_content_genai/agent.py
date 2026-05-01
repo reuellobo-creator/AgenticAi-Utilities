@@ -29,7 +29,7 @@ root_agent = LlmAgent(
 
 # Define the ADK App
 app = App(
-    name="finops_agent",
+    name="linkedin_content_genai",
     root_agent=root_agent
 )
 
